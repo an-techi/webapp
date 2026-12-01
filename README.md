@@ -1,4 +1,4 @@
-Testing webhook
+Testing webhooks
 # Jenkins Private Repository Demo
 
 A small Maven web application for practicing Jenkins with a private GitHub repository.
