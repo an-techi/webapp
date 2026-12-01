@@ -1,4 +1,4 @@
-Testing webhooks.
+Testing Poll SCM.
 # Jenkins Private Repository Demo
 
 A small Maven web application for practicing Jenkins with a private GitHub repository.
